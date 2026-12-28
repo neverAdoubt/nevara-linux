@@ -2,13 +2,16 @@
 A dark,gray-themed Linux distro based on Debian 13 with KDE Plasma (will be making other Desktop Environments.)
 Status: early development (0.5).not ready for daily use.
 
+
 Features
 Nordic theme with Papirus Dark icons
 Panel on the left,with a removable clock widget (Better Modern Clock by ProRick2358Y)
 Kitty as the default terminal
 
+
 Building
 Nevara is currently built with Cubic from the Debian 13 KDE Live ISO.
+
 
 Credits
 Debian: the base of Nevara Linux
@@ -20,7 +23,9 @@ Kitty by Kovid Goyal: terminal (GPL-3.0)
 Fastfetch: system info (MIT)
 Cubic: ISO builder
 
+
 Licenses
 Scripts: GPL-3.0-or-later (see LICENSE). Nevara logo and wallpapers: all rights reserved. Third-party software keeps its own license.
+
 
 Nevara Linux is NOT affiliated with or endorsed by Debian Linux.
