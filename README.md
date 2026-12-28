@@ -25,7 +25,7 @@ Cubic: ISO builder
 
 
 Licenses
-Scripts: GPL-3.0-or-later (see LICENSE). Nevara logo and wallpapers: all rights reserved. Third-party software keeps its own license.
+Scripts: GPL-3.0-or-later (see LICENSE).Nevara logo and wallpapers: all rights reserved. Third-party software keeps its own license.
 
 
 Nevara Linux is NOT affiliated with or endorsed by Debian Linux.
