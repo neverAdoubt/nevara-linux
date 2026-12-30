@@ -62,6 +62,8 @@ Scripts are **GPL-3.0-or-later** (see [LICENSE](LICENSE)).
 The Nevara logo and wallpapers are **all rights reserved**.
 Third-party software keeps its own license.
 
+[Click here for the Nevara website](https://neveradoubt.github.io/nevara-linux/)
+
 ---
 
 <sub>Nevara Linux is not affiliated with or endorsed by the Debian project.</sub>
