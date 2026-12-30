@@ -40,6 +40,8 @@ Other desktop environments are planned for later.
 
 Nevara is currently built with [Cubic](https://github.com/PJ-Singh-001/Cubic) from the Debian 13 KDE Live ISO.
 
+<sub> >NOTE: AI assistance was used for some Scripts and Codes. The maintainers test and are responsible for everything released.<sub>
+
 ## Credits
 
 | Project | Used for | License |
