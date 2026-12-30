@@ -49,7 +49,7 @@ Nevara is currently built with [Cubic](https://github.com/PJ-Singh-001/Cubic) fr
 | [Debian](https://www.debian.org) | The base of Nevara | Various |
 | [KDE Plasma](https://kde.org) | Desktop | Various |
 | [Nordic](https://github.com/EliverLara/Nordic) by EliverLara | Theme | GPL-3.0 |
-| Better Modern Clock by ProRick2358Y, v'Karas and Prayag Jain | Clock widget | GPL-3.0 |
+| [Better Modern Clock](https://github.com/ProRick2358Y/kde_modernclock) by ProRick2358Y | Clock widget | GPL-3.0 |
 | [KDE-Rounded-Corners](https://github.com/matinlotfali/KDE-Rounded-Corners) by matinlotfali | Window corners | GPL-3.0 |
 | [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) by the Papirus Development Team | Icons | GPL-3.0 |
 | [Kitty](https://github.com/kovidgoyal/kitty) by Kovid Goyal | Terminal | GPL-3.0 |
