@@ -1,31 +1,65 @@
-# nevara-linux
-A dark,gray-themed Linux distro based on Debian 13 with KDE Plasma (will be making other Desktop Environments.)
-Status: early development (0.8).not ready for daily use.
+<p align="center">
+  <img src="logo.svg" alt="Nevara Linux logo" width="120">
+</p>
 
+<h1 align="center">Nevara Linux</h1>
 
-Features
-Our soon to be Original Nevara theme with Papirus Dark icons
-Panel on the left,with a removable clock widget (Better Modern Clock by ProRick2358Y)
-Kitty as the default terminal
+<p align="center">
+  A dark, gray-themed Linux distro based on Debian 13 with KDE Plasma.
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/version-0.8-555555" alt="Version 0.8">
+  <img src="https://img.shields.io/badge/base-Debian%2013-555555" alt="Based on Debian 13">
+  <img src="https://img.shields.io/badge/desktop-KDE%20Plasma-555555" alt="KDE Plasma">
+  <img src="https://img.shields.io/badge/scripts-GPL--3.0-555555" alt="GPL-3.0">
+</p>
 
-Building
-Nevara is currently built with Cubic from the Debian 13 KDE Live ISO.
+> [!WARNING]
+> Nevara is in early development and **not ready for daily use**.
 
+## Features
 
-Credits
-Debian: the base of Nevara Linux
-KDE Plasma: desktop
-Nordic by EliverLara: theme (GPL-3.0)
-Better Modern Clock by ProRick2358Y, v'Karas and Prayag Jain: widget (GPL-3.0)
-Papirus by the Papirus Development Team: icons (GPL-3.0)
-Kitty by Kovid Goyal: terminal (GPL-3.0)
-Fastfetch: system info (MIT)
-Cubic: ISO builder
+- **Nevara Dark** colors with Papirus Dark icons
+- **Left panel** with a removable clock widget
+- **Kitty** as the default terminal
+- **Nemo** as the file manager
+- **Rounded window corners**
 
+## Roadmap
 
-Licenses
-Scripts: GPL-3.0-or-later (see LICENSE).Nevara logo and wallpapers: all rights reserved. Third-party software keeps its own license.
+| Version | Plan |
+|---|---|
+| 0.9 | Own panel style and window buttons, Nevara Welcome |
+| 0.95 | Update repository, Flatpak, Timeshift, hardware testing |
+| 1.0 | First public release |
 
+Other desktop environments are planned for later.
 
-Nevara Linux is NOT affiliated with or endorsed by Debian Linux.
+## Building
+
+Nevara is currently built with [Cubic](https://github.com/PJ-Singh-001/Cubic) from the Debian 13 KDE Live ISO.
+
+## Credits
+
+| Project | Used for | License |
+|---|---|---|
+| [Debian](https://www.debian.org) | The base of Nevara | Various |
+| [KDE Plasma](https://kde.org) | Desktop | Various |
+| [Nordic](https://github.com/EliverLara/Nordic) by EliverLara | Theme | GPL-3.0 |
+| Better Modern Clock by ProRick2358Y, v'Karas and Prayag Jain | Clock widget | GPL-3.0 |
+| [KDE-Rounded-Corners](https://github.com/matinlotfali/KDE-Rounded-Corners) by matinlotfali | Window corners | GPL-3.0 |
+| [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) by the Papirus Development Team | Icons | GPL-3.0 |
+| [Kitty](https://github.com/kovidgoyal/kitty) by Kovid Goyal | Terminal | GPL-3.0 |
+| [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | System info | MIT |
+| [Cubic](https://github.com/PJ-Singh-001/Cubic) | ISO builder | GPL-3.0 |
+
+## License
+
+Scripts are **GPL-3.0-or-later** (see [LICENSE](LICENSE)).
+The Nevara logo and wallpapers are **all rights reserved**.
+Third-party software keeps its own license.
+
+---
+
+<sub>Nevara Linux is not affiliated with or endorsed by the Debian project.</sub>
