@@ -1,0 +1,10 @@
+Package: nevara-archive-keyring
+Version: 1.0
+Architecture: all
+Maintainer: Nevara Linux <noreply@neveradoubt.github.io>
+Section: misc
+Priority: optional
+Description: Nevara Linux update repository and signing key
+Filename: pool/main/nevara-archive-keyring_1.0_all.deb
+Size: 2332
+SHA256: 384ce7de560f01801430966076413db5b92f4cc3a5c5bc74eb06c9137abdc452

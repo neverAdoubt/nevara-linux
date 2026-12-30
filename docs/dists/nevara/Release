@@ -1,0 +1,12 @@
+Origin: Nevara Linux
+Label: Nevara Linux
+Suite: nevara
+Codename: nevara
+Architectures: all amd64
+Components: main
+Date: Wed, 30 Dec 2026 09:57:02 GMT
+SHA256:
+ 36fde13e716ed77815c8f28f91cecca94050b3d9e23253cca7f58a33b70b7556 352 main/binary-all/Packages
+ 976ea083c2e856e28bfab6563720f5355d118f2f8ab47b5d0a46f00fe45bd197 275 main/binary-all/Packages.gz
+ 36fde13e716ed77815c8f28f91cecca94050b3d9e23253cca7f58a33b70b7556 352 main/binary-amd64/Packages
+ 976ea083c2e856e28bfab6563720f5355d118f2f8ab47b5d0a46f00fe45bd197 275 main/binary-amd64/Packages.gz

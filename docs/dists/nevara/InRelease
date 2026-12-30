@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Nevara Linux
+Label: Nevara Linux
+Suite: nevara
+Codename: nevara
+Architectures: all amd64
+Components: main
+Date: Wed, 30 Dec 2026 09:57:02 GMT
+SHA256:
+ 36fde13e716ed77815c8f28f91cecca94050b3d9e23253cca7f58a33b70b7556 352 main/binary-all/Packages
+ 976ea083c2e856e28bfab6563720f5355d118f2f8ab47b5d0a46f00fe45bd197 275 main/binary-all/Packages.gz
+ 36fde13e716ed77815c8f28f91cecca94050b3d9e23253cca7f58a33b70b7556 352 main/binary-amd64/Packages
+ 976ea083c2e856e28bfab6563720f5355d118f2f8ab47b5d0a46f00fe45bd197 275 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE8wuEhbut+o42RU8vO52CP9WRi0EFAms01W4ACgkQO52CP9WR
+i0GDiQ/9HO6ztC4fxpMPFMjYBjFQrYtHZxiuvY7MWGB/es20qh+8FfIr9XtoScx8
+/NVgBGpOthhEqPnSLfj9nnuouAcMbw93WNcfQ8tr2wyifM7pRB6pwXF4H+s2Zu/j
+Z81oFr0f8Ilck/pZnckH03cgOX00QBo44DYUUE/VgJ+N3LjEXvtl6pQhoBC8m5kC
+aXDVPn8KzT9dU9uvB74g9ULeINfgnSuFNz9GycXbCI5E9KbUo/IMnLVkPbUVyXjP
+3/VLEBcZytuHlE8w7lW7DK9mUjE4dDPcLf6slHotfRjNl7Y3xt+pqsvPcZKfLJnM
+gvUo61oAs5fJpQnDMLRoBoMnFCHfIjVkmN7LQTqNNO6BuFQrXi4HtNH2znTFk4Bu
+Rp/pj/mMxLvdG5ooS211yt2sIOs7Fqg+67hjLgmsDyPqZny5VIcs8ZZucxJVJVZK
+gnpoAlRtu2Ri/WSxTrBzwO4tB9uDJOqsxYFKROOSf/JWrpov7JYS4Jl3o0efk2El
+qtoFjpfGxPbrB+u79WaxLGIEXQXMm4R74XwIv3GubwDykLepyoiC7B259y5YxNpN
+5pGQS1Hf34cy3YgigIRaBlxwAs0vW1EHqZph3Ido5vZxmb7Ta9U79bbhF6VPXAeH
+XK+pM6o8AbRP/yA+otwoyx2rA5DC0X23d3kv2oBu/GsuFYzx1F4=
+=xDTD
+-----END PGP SIGNATURE-----
