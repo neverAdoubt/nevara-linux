@@ -1,10 +1,10 @@
 # nevara-linux
 A dark,gray-themed Linux distro based on Debian 13 with KDE Plasma (will be making other Desktop Environments.)
-Status: early development (0.5).not ready for daily use.
+Status: early development (0.8).not ready for daily use.
 
 
 Features
-Nordic theme with Papirus Dark icons
+Our soon to be Original Nevara theme with Papirus Dark icons
 Panel on the left,with a removable clock widget (Better Modern Clock by ProRick2358Y)
 Kitty as the default terminal
 
