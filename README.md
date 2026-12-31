@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.95-555555" alt="Version 0.95">
+  <img src="https://img.shields.io/badge/version-1.0-555555" alt="Version 1.0">
   <img src="https://img.shields.io/badge/base-Debian%2013-555555" alt="Based on Debian 13">
   <img src="https://img.shields.io/badge/desktop-KDE%20Plasma-555555" alt="KDE Plasma">
   <img src="https://img.shields.io/badge/scripts-GPL--3.0-555555" alt="GPL-3.0">
@@ -21,6 +21,16 @@
 [Join the Nevara Linux Discord](https://discord.gg/aafPEbGhtQ)
 
 [Source code and build script](source/) (experimental!!)
+
+## Download
+ISO:
+
+[Nevara Linux 1.0](https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.0-amd64.iso/download)
+
+SHA-256:
+
+[Nevara Linux 1.0 Sha-256](https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.0-amd64.iso.sha256/download)
+
 
 ## Features
 
