@@ -18,6 +18,8 @@
 > [!WARNING]
 > Nevara is in early development and **not ready for daily use**.
 
+[Join the Nevara Linux Discord](https://discord.gg/aafPEbGhtQ)
+
 ## Features
 
 - **Nevara Dark** colors with Papirus Dark icons
