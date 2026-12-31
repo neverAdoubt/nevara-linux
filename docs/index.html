@@ -1,1 +1,133 @@
-<!doctype html><meta charset='utf-8'><title>Nevara Linux</title><h1>Nevara Linux update repository</h1>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nevara Linux</title>
+<meta name="description" content="A simple, dark, gray Linux distro based on Debian 13 with KDE Plasma.">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#161616;--card:#232323;--line:#3a3a3a;--dim:#a0a0a0;--fg:#ececec}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Poppins,system-ui,sans-serif}
+a{color:var(--fg)}
+a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;min-height:58px}
+nav a{text-decoration:none;color:var(--dim);font-size:.9rem;padding:4px 0}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav .brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:600;margin-right:auto}
+.hero{position:relative;text-align:center;background:linear-gradient(#000,#2b2b2b);padding:72px 0 0;overflow:hidden}
+.hero img.logo{width:120px;height:120px}
+h1{font-weight:300;font-size:clamp(2.2rem,8vw,4.2rem);letter-spacing:.2em;text-transform:uppercase;margin:20px 0 0;line-height:1.2}
+.hero p{color:#c4c4c4;margin:8px auto 24px;max-width:34em;padding:0 20px}
+.button{display:inline-block;padding:11px 26px;margin:5px;border-radius:999px;border:1px solid #5a5a5a;text-decoration:none;transition:.2s}
+.button:hover{transform:translateY(-2px);border-color:#fff}
+.button.main{background:var(--fg);color:#000;border-color:var(--fg);font-weight:600}
+.range{display:block;width:100%;height:clamp(130px,22vw,280px);margin-top:20px}
+section{padding:56px 0 8px}
+h2{font-weight:300;font-size:1.9rem;margin:0 0 4px}
+.sub{color:var(--dim);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card:hover{border-color:#5a5a5a}
+.card h3{margin:0 0 6px;font-size:1.05rem;font-weight:600}
+.card p{margin:0;color:var(--dim)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
+figure{margin:0}
+figure.wide{grid-column:1/-1}
+figure a{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;transition:transform .4s}
+figure a:hover img{transform:scale(1.02)}
+figcaption{color:var(--dim);font-size:.9rem;margin-top:8px}
+figcaption b{color:var(--fg);margin-right:6px}
+ol{list-style:none;counter-reset:s;padding:0;margin:28px 0;max-width:720px}
+ol li{counter-increment:s;position:relative;padding:0 0 18px 52px}
+ol li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border:1px solid #5a5a5a;border-radius:50%;text-align:center;line-height:30px}
+pre{background:#000;border:1px solid var(--line);border-radius:10px;padding:12px 16px;overflow-x:auto;margin:10px 0;font:14px/1.6 ui-monospace,monospace}
+.note{border-left:3px solid var(--dim);background:var(--card);padding:12px 16px;border-radius:8px;max-width:720px}
+dialog{padding:0;border:1px solid var(--line);background:#000;max-width:96vw;max-height:94vh}
+dialog img{display:block;max-width:96vw;max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.9)}
+footer{margin-top:64px;padding:28px 0 44px;border-top:1px solid var(--line);color:var(--dim);font-size:.85rem}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.js .reveal.in{opacity:1;transform:none}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+<a class="brand" href="#top"><img src="logo.svg" width="30" height="30" alt="">Nevara</a>
+<a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#download">Download</a><a href="#install">Install</a>
+<a href="https://github.com/neverAdoubt/nevara-linux">GitHub</a>
+<a data-discord hidden>Discord</a>
+</div></nav>
+<header class="hero" id="top">
+<img class="logo" src="logo.svg" alt="Nevara Linux logo">
+<h1>Nevara</h1>
+<p>A simple, dark, gray Linux desktop. Based on Debian.</p>
+<a class="button main" href="#download">Download 1.0</a><a class="button" href="#screenshots">Take a look</a>
+<svg class="range" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path fill="#404040" d="M0 250 180 150 300 200 520 60 700 210 860 130 1060 230 1260 120 1440 200V320H0Z"/><path fill="#2b2b2b" d="M0 290 240 210 420 260 640 160 820 270 1040 190 1220 270 1440 230V320H0Z"/><path fill="#161616" d="M0 320V300L300 265 560 305 900 250 1180 305 1440 280V320Z"/></svg>
+</header>
+<main class="wrap">
+<section id="features"><h2>Features</h2><p class="sub">Calm by default, ready to use.</p>
+<div class="grid"><article class="card reveal"><h3>Its own dark look</h3><p>Theme, panel, window buttons, login and splash screens, all in grays.</p></article>
+<article class="card reveal"><h3>Gray icons</h3><p>A Papirus icon set recolored to match, so nothing shouts.</p></article>
+<article class="card reveal"><h3>Nevara Welcome</h3><p>First-time setup, updates and recommended apps in one place.</p></article>
+<article class="card reveal"><h3>Comfortable tools</h3><p>Kitty terminal, Nemo file manager and rounded window corners.</p></article>
+<article class="card reveal"><h3>Signed updates</h3><p>Nevara’s own parts update from a signed repository.</p></article>
+<article class="card reveal"><h3>Debian underneath</h3><p>Based on Debian 13 with KDE Plasma 6. (we love you debian) </p></article></div></section>
+<section id="screenshots"><h2>Screenshots</h2><p class="sub">Click any picture to see it full size. </p>
+<div class="gallery"><figure class="reveal wide"><a href="shots/desktop.webp" data-zoom><img src="shots/desktop.webp" width="1920" height="1080" loading="lazy" alt="The Nevara desktop. A side panel, a quiet wallpaper and a modern clock."></a><figcaption><b>The Nevara desktop</b> A side panel, a quiet wallpaper and a modern clock.</figcaption></figure>
+<figure class="reveal"><a href="shots/menu.webp" data-zoom><img src="shots/menu.webp" width="1920" height="1080" loading="lazy" alt="App menu. Everything one click from the panel."></a><figcaption><b>App menu</b> Everything one click from the panel.</figcaption></figure>
+<figure class="reveal"><a href="shots/terminal.webp" data-zoom><img src="shots/terminal.webp" width="1920" height="1080" loading="lazy" alt="Kitty and fastfetch. Nevara’s own ASCII art."></a><figcaption><b>Kitty and fastfetch</b> Nevara’s own ASCII art.</figcaption></figure>
+<figure class="reveal"><a href="shots/workspace.webp" data-zoom><img src="shots/workspace.webp" width="1920" height="1080" loading="lazy" alt="At work. Nemo, the terminal and cava side by side. (cava,and fastfetch built-in)"></a><figcaption><b>At work</b> Nemo, the terminal and cava side by side. (cava,and fastfetch built-in) </figcaption></figure>
+<figure class="reveal"><a href="shots/installer.webp" data-zoom><img src="shots/installer.webp" width="902" height="613" loading="lazy" alt="Installer. Install from the live system when you’re ready."></a><figcaption><b>Installer</b> Install from the live system when you’re ready.</figcaption></figure></div></section>
+<section id="download"><h2>Download</h2><p class="sub">Nevara Linux 1.0 · 64-bit PC · about 3.9 GB</p>
+<a class="button main" href="https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.0-amd64.iso/download">Download from SourceForge</a>
+<p>SHA-256 checksum:</p><pre id="sha">Current SHA-256: 466fe8d21928b80297e9f8ec74c0b8a942e199e343c02708cf7c7bd97dbc0f81 nevara-linux-1.0-amd64.iso
+</pre></section>
+<section id="install"><h2>Install</h2><p class="sub">Six steps from download to desktop.</p>
+<ol>
+<li><b>Back up your files.</b> Installing can erase a disk.</li>
+<li><b>Check your download.</b> The result must match the checksum above.<pre>sha256sum nevara-linux-1.0-amd64.iso</pre></li>
+<li><b>Write it to a USB stick</b> (8 GB or larger) with Fedora Media Writer, balenaEtcher or Ventoy. This erases the stick.</li>
+<li><b>Boot from the stick.</b> Restart and open your computer's boot menu.</li>
+<li><b>Try the live system.</b> Check Wi-Fi, sound and display first.</li>
+<li><b>Install.</b> Open the installer on the desktop and read the partition summary carefully before confirming.</li>
+</ol>
+<p class="note">To update later, open <b>Nevara Welcome → Updates</b>, or run <code>sudo apt update &amp;&amp; sudo apt upgrade</code>.</p></section>
+</main>
+<footer><div class="wrap">Nevara Linux is based on Debian. It is not affiliated with or endorsed by the Debian project.<br>Scripts are GPL-3.0-or-later. The Nevara logo and wallpapers are all rights reserved.</div></footer>
+<dialog aria-label="Screenshot"><img alt=""></dialog>
+<script>
+// Fill these in, then publish again.
+const DISCORD = "https://discord.gg/aafPEbGhtQ";
+const SHA256 = "466fe8d21928b80297e9f8ec74c0b8a942e199e343c02708cf7c7bd97dbc0f81";
+
+document.querySelectorAll("[data-discord]").forEach(a => { if (DISCORD) { a.href = DISCORD; a.hidden = false; } });
+if (SHA256) document.getElementById("sha").textContent = SHA256;
+
+const box = document.querySelector("dialog");
+document.querySelectorAll("[data-zoom]").forEach(a => a.addEventListener("click", e => {
+  if (!box.showModal) return;
+  e.preventDefault();
+  box.firstElementChild.src = a.href;
+  box.firstElementChild.alt = a.firstElementChild.alt;
+  box.showModal();
+}));
+box.addEventListener("click", () => box.close());
+
+if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); seen.unobserve(e.target); } }));
+  document.querySelectorAll(".reveal").forEach(el => seen.observe(el));
+}
+</script>
+</body>
+</html>
