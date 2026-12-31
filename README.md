@@ -28,6 +28,13 @@
 - **Nemo** as the file manager
 - **Rounded window corners**
 
+
+## Screenshots
+![Desktop](screenshots/desktop.png)
+![App menu](screenshots/menu.png)
+![Apps](screenshots/apps.png)
+
+
 ## Roadmap
 
 | Version | Plan |
