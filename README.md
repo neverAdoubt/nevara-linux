@@ -57,6 +57,7 @@ Nevara is currently built with [Cubic](https://github.com/PJ-Singh-001/Cubic) fr
 | [Kitty](https://github.com/kovidgoyal/kitty) by Kovid Goyal | Terminal | GPL-3.0 |
 | [Fastfetch](https://github.com/fastfetch-cli/fastfetch) | System info | MIT |
 | [Cubic](https://github.com/PJ-Singh-001/Cubic) | ISO builder | GPL-3.0 |
+| [Poppins font](https://github.com/itfoundry/Poppins) by The Poppins Project Authors | Font | SIL Open Font License 1.1.
 
 ## License
 
