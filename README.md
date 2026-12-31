@@ -16,7 +16,7 @@
 </p>
 
 > [!WARNING]
-> Nevara is in early development and **not ready for daily use**.
+> Nevara is in early development and **not ready for daily use** (debian is already stable,not sure about us.).
 
 [Join the Nevara Linux Discord](https://discord.gg/aafPEbGhtQ)
 
