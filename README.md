@@ -20,6 +20,8 @@
 
 [Join the Nevara Linux Discord](https://discord.gg/aafPEbGhtQ)
 
+[Source code and build script](source/) (experimental!!)
+
 ## Features
 
 - **Nevara Dark** colors with Papirus Dark icons
