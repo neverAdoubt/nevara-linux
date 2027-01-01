@@ -25,11 +25,11 @@
 ## Download
 ISO:
 
-[Nevara Linux 1.0](https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.3-amd64.iso/download)
+[Nevara Linux 1.3](https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.3-amd64.iso/download)
 
 SHA-256:
 
-[Nevara Linux 1.0 Sha-256](https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.3-amd64.iso.sha256/download)
+[Nevara Linux 1.3 Sha-256](https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.3-amd64.iso.sha256/download)
 
 
 ## Features
