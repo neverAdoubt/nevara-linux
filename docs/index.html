@@ -71,7 +71,7 @@ footer{margin-top:64px;padding:28px 0 44px;border-top:1px solid var(--line);colo
 <img class="logo" src="logo.svg" alt="Nevara Linux logo">
 <h1>Nevara</h1>
 <p>A simple, dark, gray Linux desktop. Based on Debian.</p>
-<a class="button main" href="#download">Download 1.0</a><a class="button" href="#screenshots">Take a look</a>
+<a class="button main" href="#download">Download 1.3</a><a class="button" href="#screenshots">Take a look</a>
 <svg class="range" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path fill="#404040" d="M0 250 180 150 300 200 520 60 700 210 860 130 1060 230 1260 120 1440 200V320H0Z"/><path fill="#2b2b2b" d="M0 290 240 210 420 260 640 160 820 270 1040 190 1220 270 1440 230V320H0Z"/><path fill="#161616" d="M0 320V300L300 265 560 305 900 250 1180 305 1440 280V320Z"/></svg>
 </header>
 <main class="wrap">
@@ -88,14 +88,14 @@ footer{margin-top:64px;padding:28px 0 44px;border-top:1px solid var(--line);colo
 <figure class="reveal"><a href="shots/terminal.webp" data-zoom><img src="shots/terminal.webp" width="1920" height="1080" loading="lazy" alt="Kitty and fastfetch. Nevara’s own ASCII art."></a><figcaption><b>Kitty and fastfetch</b> Nevara’s own ASCII art.</figcaption></figure>
 <figure class="reveal"><a href="shots/workspace.webp" data-zoom><img src="shots/workspace.webp" width="1920" height="1080" loading="lazy" alt="At work. Nemo, the terminal and cava side by side. (cava,and fastfetch built-in)"></a><figcaption><b>At work</b> Nemo, the terminal and cava side by side. (cava,and fastfetch built-in) </figcaption></figure>
 <figure class="reveal"><a href="shots/installer.webp" data-zoom><img src="shots/installer.webp" width="902" height="613" loading="lazy" alt="Installer. Install from the live system when you’re ready."></a><figcaption><b>Installer</b> Install from the live system when you’re ready.</figcaption></figure></div></section>
-<section id="download"><h2>Download</h2><p class="sub">Nevara Linux 1.0 · 64-bit PC · about 3.9 GB</p>
-<a class="button main" href="https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.0-amd64.iso/download">Download from SourceForge</a>
-<p>SHA-256 checksum:</p><pre id="sha">Current SHA-256: 466fe8d21928b80297e9f8ec74c0b8a942e199e343c02708cf7c7bd97dbc0f81 nevara-linux-1.0-amd64.iso
+<section id="download"><h2>Download</h2><p class="sub">Nevara Linux 1.3 · 64-bit PC · about 3.4 GB</p>
+<a class="button main" href="https://sourceforge.net/projects/nevara-linux/files/nevara-linux-1.3-amd64.iso/download">Download from SourceForge</a>
+<p>SHA-256 checksum:</p><pre id="sha">Current SHA-256: 38ab2125055e74b5dd83faa7be1793456b50e8d38e0ae0e54e40b8684e80b6e1  nevara-linux-1.3-amd64.iso
 </pre></section>
 <section id="install"><h2>Install</h2><p class="sub">Six steps from download to desktop.</p>
 <ol>
 <li><b>Back up your files.</b> Installing can erase a disk.</li>
-<li><b>Check your download.</b> The result must match the checksum above.<pre>sha256sum nevara-linux-1.0-amd64.iso</pre></li>
+<li><b>Check your download.</b> The result must match the checksum above.<pre>sha256sum nevara-linux-1.3-amd64.iso</pre></li>
 <li><b>Write it to a USB stick</b> (8 GB or larger) with Fedora Media Writer, balenaEtcher or Ventoy. This erases the stick.</li>
 <li><b>Boot from the stick.</b> Restart and open your computer's boot menu.</li>
 <li><b>Try the live system.</b> Check Wi-Fi, sound and display first.</li>
@@ -108,7 +108,7 @@ footer{margin-top:64px;padding:28px 0 44px;border-top:1px solid var(--line);colo
 <script>
 // Fill these in, then publish again.
 const DISCORD = "https://discord.gg/aafPEbGhtQ";
-const SHA256 = "466fe8d21928b80297e9f8ec74c0b8a942e199e343c02708cf7c7bd97dbc0f81";
+const SHA256 = "38ab2125055e74b5dd83faa7be1793456b50e8d38e0ae0e54e40b8684e80b6e1";
 
 document.querySelectorAll("[data-discord]").forEach(a => { if (DISCORD) { a.href = DISCORD; a.hidden = false; } });
 if (SHA256) document.getElementById("sha").textContent = SHA256;
