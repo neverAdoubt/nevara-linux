@@ -4,9 +4,9 @@ Suite: nevara
 Codename: nevara
 Architectures: all amd64
 Components: main
-Date: Fri, 01 Jan 2027 12:45:00 GMT
+Date: Fri, 01 Jan 2027 12:59:16 GMT
 SHA256:
- 36fde13e716ed77815c8f28f91cecca94050b3d9e23253cca7f58a33b70b7556 352 main/binary-all/Packages
- 8cfff9ac913d6ee6dafe6388b0514039551d638a6d87fa25642b415c9f726874 275 main/binary-all/Packages.gz
- 36fde13e716ed77815c8f28f91cecca94050b3d9e23253cca7f58a33b70b7556 352 main/binary-amd64/Packages
- 8cfff9ac913d6ee6dafe6388b0514039551d638a6d87fa25642b415c9f726874 275 main/binary-amd64/Packages.gz
+ 8660fe6afc89120b40520c515b2d1e79b9c0100dae451e6907fc17c8b4e2a5c8 936 main/binary-all/Packages
+ 5a57293beeff1a15adf54780971ddaed6cc80648d0656f09dec85db588847f38 512 main/binary-all/Packages.gz
+ 8660fe6afc89120b40520c515b2d1e79b9c0100dae451e6907fc17c8b4e2a5c8 936 main/binary-amd64/Packages
+ 5a57293beeff1a15adf54780971ddaed6cc80648d0656f09dec85db588847f38 512 main/binary-amd64/Packages.gz
