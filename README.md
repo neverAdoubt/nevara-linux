@@ -34,6 +34,7 @@ SHA-256:
 
 ## Features
 
+- **Update** from the Nevara Welcome app
 - **Nevara Dark** colors with Papirus Dark icons
 - **Left panel** with a removable clock widget
 - **Kitty** as the default terminal
