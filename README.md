@@ -15,12 +15,18 @@
   <img src="https://img.shields.io/badge/scripts-GPL--3.0-555555" alt="GPL-3.0">
 </p>
 
-> [!WARNING]
-> Nevara is in early development and **not ready for daily use** (debian is already stable,not sure about us.).
-
 [Join the Nevara Linux Discord](https://discord.gg/aafPEbGhtQ)
 
 [Source code and build script](source/) (experimental!! 1.0 script)
+
+## Updating
+Already on 1.0? No reinstall needed:
+Open Welcome → Updates (or run sudo apt update && sudo apt upgrade --with-new-pkgs)
+Restart from the menu. Don't force power off right after updating.
+Run nevara-apply-mine (no sudo), then log out and back in
+
+Bugs: https://discord.gg/aafPEbGhtQ
+
 
 ## Download
 ISO:
